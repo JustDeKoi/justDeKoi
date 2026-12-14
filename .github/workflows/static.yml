@@ -15,4 +15,4 @@ jobs:
           nekoweb-api-key: ${{ secrets.651bd131959e6247de5bfd2a6f3e2c5b832239e26e3bc5aa4ec0bc37a5cd0f87 }}
           nekoweb-domain: 'justdekoi.nekoweb.org'
           nekoweb-username: 'justdekoi'
-          directory: 'public'
+          directory: 'justDeKoi'
