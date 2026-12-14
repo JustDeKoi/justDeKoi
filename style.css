@@ -1,16 +1,13 @@
 :root{
   --header-image: url(https://files.catbox.moe/u5ildd.png)
 }
+
 .box{
   max-width: 1000px;
-  margin: 50px auto;
+  margin: 10px auto;
   display: grid;
   gap: 15px;
   grid-template-columns: 250px minmax(0, 1fr);
-}
-
-footer, main {
-  background-color: #DBC380;
 }
 
 body, footer, main, nav, header {
@@ -19,13 +16,14 @@ body, footer, main, nav, header {
   border: black 1px solid;
   margin: 0;
 }
+
 body{
   background-image: url(https://files.catbox.moe/ac6mtv.png);
   background-repeat: no-repeat;
   background-size: cover;
-  
 }
 
+/* ENCABEZADO DE LA WEB */
 header {
   /*grid-row: 1 / 2;
   grid-column: 1 / 3;*/
@@ -38,18 +36,51 @@ header {
   
 }
 
+/* NAVEGACION Y CONTENIDOS */
 nav {
   width: 100%;
   height: 100px;
+  text-align: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+}
+.sticky {
+    position: sticky;
+    top: 0px;
+    width: 100%;
+    z-index: 1049;
+}
+#desktop {
+    display: flex;
+    align-items: center;
+}
+.home, .aboutMe, .art, .blog, .other, .credits{
+  margin: 5px;
+  border: 10px;
+  padding: 10px;
+  align-content: center middle;
+  border: black 5px solid;
+  background-color: aliceblue;
+  
 }
 
-footer {
-  grid-row: 3 / 4;
-  grid-column: 1 / 3  ;
-}
+/* CONTENIDO PRINCIPAL */
 
 main {
+  background-color: #DBC380;
   grid-row: 2 / 3;
   grid-column: 1 / 3  ;
   height: max-content;
+}
+
+/* FOOTER... no hay mas */
+
+footer {
+  background-color: #DBC380;
+  grid-row: 3 / 4;
+  grid-column: 1 / 3  ;
 }
