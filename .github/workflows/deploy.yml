@@ -16,6 +16,6 @@ jobs:
           uses: indiefellas/deploy2nekoweb@main
           with:
             nekoweb-api-key: ${{ secrets.NEKOWEB_API_KEY }}
-            nekoweb-domain: 'justdekoi.nekoweb.org'
+            nekoweb-domain: 'https://justdekoi.nekoweb.org/'
             nekoweb-username: 'justdekoi'
-            directory: '/justdekoi.nekoweb.org'
+            directory: 'justdekoi.nekoweb.org'
